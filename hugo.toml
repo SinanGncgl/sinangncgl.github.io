@@ -5,6 +5,29 @@ theme = 'PaperMod'
 
 [params]
   enableGoogleAnalytics = true
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+  ShowShareButtons = false
+  mainSections = ["posts"]
+  description = "Writing about compilers, systems, Rust, and software engineering."
+
+  [params.homeInfoParams]
+    Title = "Hi, I'm Sinan"
+    Content = "I write about compilers, systems, Rust, and the ideas that make software work."
 
 [params.analytics.google]
   siteID = "G-ER8M6KT8WP"
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    name = "GitHub"
+    url = "https://github.com/SinanGncgl"
+    weight = 20

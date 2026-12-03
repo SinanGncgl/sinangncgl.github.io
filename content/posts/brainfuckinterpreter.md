@@ -2,6 +2,7 @@
 title: "Implementing an interpreter for Brainfuck language Part-1"
 date: 2025-01-27
 draft: false
+description: "A step-by-step look at building a Brainfuck interpreter in Rust."
 ---
 
 # Building a Brainfuck Interpreter in Rust
