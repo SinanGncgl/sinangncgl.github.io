@@ -3,6 +3,10 @@ title: "Implementing an interpreter for Brainfuck language Part-1"
 date: 2025-01-27
 draft: false
 description: "A step-by-step look at building a Brainfuck interpreter in Rust."
+summary: "Build a Brainfuck interpreter in Rust, step by step—from tokenizing commands to executing loops."
+cover:
+  image: "/images/posts/brainfuck-interpreter.svg"
+  alt: "Illustrated Brainfuck interpreter in Rust thumbnail, with code brackets and memory cells."
 ---
 
 # Building a Brainfuck Interpreter in Rust

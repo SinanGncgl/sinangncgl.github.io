@@ -1,0 +1,37 @@
+.post-entry .entry-cover {
+    overflow: hidden;
+    margin: calc(var(--gap) * -1) calc(var(--gap) * -1) var(--gap);
+    border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.post-entry .entry-cover img {
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.post-entry {
+    padding-bottom: calc(var(--gap) * 2 + 28px);
+}
+
+.post-entry .entry-content {
+    -webkit-line-clamp: 3;
+}
+
+.post-entry .entry-link::after {
+    position: absolute;
+    right: var(--gap);
+    bottom: var(--gap);
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: var(--primary);
+    color: var(--theme);
+    content: "Read the post →";
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.post-entry:hover .entry-link::after {
+    opacity: 0.84;
+}
