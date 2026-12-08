@@ -10,6 +10,37 @@
     object-fit: cover;
 }
 
+@media screen and (min-width: 769px) {
+    .post-entry:has(.entry-cover) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+        grid-template-areas:
+            "cover header"
+            "cover content"
+            "cover footer";
+        align-items: center;
+        column-gap: var(--gap);
+    }
+
+    .post-entry:has(.entry-cover) .entry-cover {
+        grid-area: cover;
+        margin: 0;
+        border-radius: var(--radius);
+    }
+
+    .post-entry:has(.entry-cover) .entry-header {
+        grid-area: header;
+    }
+
+    .post-entry:has(.entry-cover) .entry-content {
+        grid-area: content;
+    }
+
+    .post-entry:has(.entry-cover) .entry-footer {
+        grid-area: footer;
+    }
+}
+
 .post-entry {
     padding-bottom: calc(var(--gap) * 2 + 28px);
 }
