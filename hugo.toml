@@ -11,6 +11,7 @@ theme = 'PaperMod'
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true
+  ShowToc = true
   ShowShareButtons = false
   mainSections = ["posts"]
   description = "Writing about compilers, systems, Rust, and software engineering."
