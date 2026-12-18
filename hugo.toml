@@ -4,7 +4,6 @@ title = 'Sinan Gencoglu - Blog'
 theme = 'PaperMod'
 
 [params]
-  enableGoogleAnalytics = true
   defaultTheme = "auto"
   disableThemeToggle = false
   ShowReadingTime = true
@@ -20,8 +19,8 @@ theme = 'PaperMod'
     Title = "Hi, I'm Sinan"
     Content = "I write about compilers, systems, Rust, and the ideas that make software work."
 
-[params.analytics.google]
-  siteID = "G-ER8M6KT8WP"
+[params.analytics.goatCounter]
+code = "sinangncgl"
 
 [menu]
   [[menu.main]]
