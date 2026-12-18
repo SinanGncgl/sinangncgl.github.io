@@ -6,6 +6,7 @@ theme = 'PaperMod'
 [params]
   defaultTheme = "auto"
   disableThemeToggle = false
+  comments = true
   ShowReadingTime = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
@@ -20,7 +21,19 @@ theme = 'PaperMod'
     Content = "I write about compilers, systems, Rust, and the ideas that make software work."
 
 [params.analytics.goatCounter]
-code = "sinangncgl"
+  code = "sinangncgl"
+
+[params.giscus]
+  repo = "SinanGncgl/sinangncgl.github.io"
+  repoId = "R_kgDOJIXabQ"
+  category = "General"
+  categoryId = "DIC_kwDOJIXabc4DN0HN"
+  mapping = "pathname"
+  reactionsEnabled = "1"
+  emitMetadata = "0"
+  inputPosition = "bottom"
+  theme = "preferred_color_scheme"
+  lang = "en"
 
 [menu]
   [[menu.main]]
@@ -28,6 +41,18 @@ code = "sinangncgl"
     url = "/posts/"
     weight = 10
   [[menu.main]]
+    name = "Projects"
+    url = "/projects/"
+    weight = 20
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 30
+  [[menu.main]]
+    name = "RSS"
+    url = "/index.xml"
+    weight = 40
+  [[menu.main]]
     name = "GitHub"
     url = "https://github.com/SinanGncgl"
-    weight = 20
+    weight = 50
