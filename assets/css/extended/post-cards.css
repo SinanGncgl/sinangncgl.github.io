@@ -66,3 +66,35 @@
 .post-entry:hover .entry-link::after {
     opacity: 0.84;
 }
+
+.post-single {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.post-single .entry-cover {
+    margin-bottom: var(--gap);
+    overflow: hidden;
+}
+
+.post-single .entry-cover img {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+}
+
+.post-title,
+.post-content {
+    overflow-wrap: anywhere;
+}
+
+.post-content {
+    min-width: 0;
+}
+
+.post-content pre,
+.post-content table,
+.post-content .highlight {
+    max-width: 100%;
+}
