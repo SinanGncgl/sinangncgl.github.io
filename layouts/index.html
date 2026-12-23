@@ -1,0 +1,338 @@
+{{- define "main" }}
+<div class="portfolio-home">
+  <section class="portfolio-hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow">Software Engineer · Cologne, Germany</p>
+      <h1>Building reliable systems<br>and useful machine learning.</h1>
+      <p class="hero-summary">
+        Software engineer with around four years of experience, most of it at Electronic Arts
+        building internal tools and data pipelines in Python and FastAPI.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="/Sinan_Gencoglu_Resume.docx" download>Download CV</a>
+        <a class="button button-secondary" href="#experience">View experience</a>
+      </div>
+      <div class="hero-links" aria-label="Professional profiles">
+        <a href="mailto:sinan.gencogluu@gmail.com">Email <span>↗</span></a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="Software engineering profile">
+      <div class="visual-grid"></div>
+      <div class="code-window">
+        <div class="code-toolbar">
+          <span></span><span></span><span></span>
+          <b>engineer.rs</b>
+        </div>
+        <pre><code><i>impl</i> <strong>Engineer</strong> {
+  <i>fn</i> <strong>work</strong>(&self) {
+    build(<em>"reliable systems"</em>);
+    ship(<em>"quality work"</em>);
+    collaborate(<em>"with openness"</em>);
+  }
+}</code></pre>
+      </div>
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="status-pill"><span></span> Available for conversations</div>
+    </div>
+  </section>
+
+  <section class="portfolio-section stats-section" aria-label="Career highlights">
+    <div><strong>4</strong><span>Years building software</span></div>
+    <div><strong>2</strong><span>Published research papers</span></div>
+    <div><strong>1</strong><span>US patent</span></div>
+    <div><strong>1st</strong><span>National BCI competition</span></div>
+  </section>
+
+  <section class="portfolio-section about-section" id="about">
+    <div class="section-heading">
+      <p class="eyebrow">About me</p>
+      <h2>How I see myself</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-lead">
+        I enjoy understanding systems deeply, working close to low-level concepts,
+        and building useful things from scratch.
+      </p>
+      <div class="about-copy">
+        <p>
+          My background is in software engineering and applied machine learning. At Electronic Arts,
+          I have spent most of the last four years building internal tools and data pipelines that
+          help engineering and creative teams work faster.
+        </p>
+        <p>
+          I write Rust because I enjoy learning how systems work, challenge myself with difficult
+          problems, and contribute to open-source Rust projects. I am looking for a role where I can
+          continue to build, learn, and make a meaningful contribution.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="experience">
+    <div class="section-heading">
+      <p class="eyebrow">Career</p>
+      <h2>Experience</h2>
+    </div>
+
+    <div class="timeline">
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <p>Sep 2023 — Present</p>
+          <span>Cologne, Germany</span>
+        </div>
+        <div class="timeline-content">
+          <h3>Software Engineer II</h3>
+          <h4>Electronic Arts</h4>
+          <p>
+            Built internal tools and data pipelines used across Electronic Arts studios and
+            campaign teams.
+          </p>
+          <ul>
+            <li>Built the internal pipeline that collects player data from several studios and delivers it to teams that use it, replacing a manual process that took thousands of hours annually and running on schedule in under 10 hours.</li>
+            <li>Built an ML-based photo editing and asset delivery tool for FC Online, FUT and mobile campaign teams, cutting thousands of hours of manual work with roughly an 80% cost reduction.</li>
+            <li>Led the FC IQ Player Roles feature from start to launch: the ML classification system, cross-team coordination and production release. The work resulted in a US patent.</li>
+            <li>Rewrote legacy internal tools on AWS, making them more reliable and easier for new engineers to maintain.</li>
+            <li>Wrote Rust tooling that runs database migrations in production environments.</li>
+            <li>Worked with engineers, data producers and non-technical stakeholders to turn requirements into technical specifications and keep deliveries on schedule.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <p>Jul 2022 — Jan 2023</p>
+          <span>Hamburg, Germany</span>
+        </div>
+        <div class="timeline-content">
+          <h3>Software Engineer</h3>
+          <h4>freiheit.com technologies</h4>
+          <p>
+            Developed backend services on a distributed platform and supported deployments across staging and production.
+          </p>
+          <ul>
+            <li>Developed services in Go, including API design and REST and gRPC communication between services.</li>
+            <li>Set up Docker and Kubernetes deployments for several services with zero-downtime releases.</li>
+            <li>Worked across several domains in a small team and shipped every sprint.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="academic-experience">
+    <div class="section-heading">
+      <p class="eyebrow">Teaching & research</p>
+      <h2>Academic experience</h2>
+    </div>
+    <div class="timeline">
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <p>Jan — Jul 2023</p>
+          <span>Remote</span>
+        </div>
+        <div class="timeline-content">
+          <h3>Part-Time Instructor</h3>
+          <h4>Middle East Technical University</h4>
+          <p>Taught CENG-240 Programming with Python for Engineers.</p>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <p>Nov 2020 — Feb 2023</p>
+          <span>Ankara, Türkiye</span>
+        </div>
+        <div class="timeline-content">
+          <h3>Graduate Student Researcher</h3>
+          <h4>METU ImageLab</h4>
+          <p>
+            Researched generative models, weakly-supervised learning and few-shot learning in the
+            METU Computer Vision and Machine Learning Research Lab, advised by Gökberk Cinbis.
+          </p>
+          <ul>
+            <li>Developed deep learning models for image generation</li>
+            <li>Built few-shot classification systems</li>
+          </ul>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <p>Feb — Jul 2022</p>
+          <span>Ankara, Türkiye</span>
+        </div>
+        <div class="timeline-content">
+          <h3>Teaching Assistant</h3>
+          <h4>Middle East Technical University</h4>
+          <p>
+            Assisted with CENG-301 Data Structures and Algorithms and CENG-443 Introduction to
+            Object-Oriented Programming Languages and Systems.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section split-section" id="skills">
+    <div class="section-heading">
+      <p class="eyebrow">Toolbox</p>
+      <h2>Skills</h2>
+    </div>
+    <div class="skill-grid">
+      <article>
+        <h3>Languages</h3>
+        <div><span>Python</span><span>SQL</span><span>Rust</span></div>
+      </article>
+      <article>
+        <h3>Backend</h3>
+        <div><span>FastAPI</span><span>REST</span><span>gRPC</span></div>
+      </article>
+      <article>
+        <h3>Data & ML</h3>
+        <div><span>Airflow</span><span>ETL pipelines</span><span>PostgreSQL</span><span>PyTorch</span><span>Computer vision</span><span>Generative models</span></div>
+      </article>
+      <article>
+        <h3>Platform</h3>
+        <div><span>AWS S3</span><span>AWS EC2</span><span>Docker</span><span>Kubernetes</span><span>CI/CD</span><span>Linux</span></div>
+      </article>
+      <article>
+        <h3>Tools</h3>
+        <div><span>Git</span><span>Perforce</span><span>Grafana</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="education">
+    <div class="section-heading">
+      <p class="eyebrow">Learning</p>
+      <h2>Education</h2>
+    </div>
+    <div class="education-grid">
+      <article>
+        <p class="education-year">2020 — 2022</p>
+        <h3>M.Sc. Computer Engineering</h3>
+        <h4>Middle East Technical University</h4>
+        <p>Advanced Algorithms, Machine Learning, Deep Learning, Generative Models, Information Retrieval, and Parallel Computing.</p>
+      </article>
+      <article>
+        <p class="education-year">2016 — 2020</p>
+        <h3>B.Sc. Computer Engineering</h3>
+        <h4>Ankara University</h4>
+        <p>Coursework: Data Structures and Algorithms, Digital Image Processing, and Data Mining.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="open-source">
+    <div class="section-heading">
+      <p class="eyebrow">Community</p>
+      <h2>Open-source contributions</h2>
+    </div>
+    <div class="detail-grid">
+      <article>
+        <p class="education-year">Pull request #3743</p>
+        <h3><a href="https://github.com/tracel-ai/burn" target="_blank" rel="noopener">Burn</a></h3>
+        <p>Rust deep learning framework.</p>
+      </article>
+      <article>
+        <p class="education-year">Pull request #16066</p>
+        <h3><a href="https://github.com/zed-industries/zed" target="_blank" rel="noopener">Zed</a></h3>
+        <p>Code editor written in Rust.</p>
+      </article>
+      <article>
+        <p class="education-year">Pull request #2952</p>
+        <h3><a href="https://github.com/spacedriveapp/spacedrive" target="_blank" rel="noopener">Spacedrive</a></h3>
+        <p>Distributed file system in Rust and TypeScript.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="recognition">
+    <div class="section-heading">
+      <p class="eyebrow">Recognition</p>
+      <h2>Awards & publications</h2>
+    </div>
+    <div class="recognition-grid">
+      <article>
+        <p class="education-year">US Patent</p>
+        <h3>FC IQ Player Roles · Electronic Arts</h3>
+        <p>Granted for the Player Roles ML feature implemented from scratch.</p>
+      </article>
+      <article>
+        <p class="education-year">1st Place · TUBITAK</p>
+        <h3>Brain-Computer Interface Competition</h3>
+        <p>Built a real-time machine learning model allowing paralysed users to control a computer with neural signals.</p>
+      </article>
+      <article>
+        <p class="education-year">2019 — Present</p>
+        <h3>TUBITAK Research Scholarship</h3>
+        <p>Supported applied research in computer engineering and machine learning.</p>
+      </article>
+      <article>
+        <p class="education-year">Dogus Hackathon Finalist</p>
+        <h3>About 850 participants</h3>
+        <p>Built an NLP model for automatic subtitle generation.</p>
+      </article>
+      <article>
+        <p class="education-year">SIU 2020</p>
+        <h3>Sign Language Video Synthesis using Skeleton Sequence</h3>
+        <p>S. Gencoglu, H.Y. Keles.</p>
+      </article>
+      <article>
+        <p class="education-year">ISMSIT 2019</p>
+        <h3>Hand and Face Segmentation with Deep Convolutional Networks using Limited Labeled Data</h3>
+        <p>O.M. Sincan, S. Gencoglu, et al.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="mentorship">
+    <div class="section-heading">
+      <p class="eyebrow">Teaching</p>
+      <h2>Mentorship</h2>
+    </div>
+    <div class="education-grid">
+      <article>
+        <p class="education-year">May — Sep 2022</p>
+        <h3>Google Summer of Code · ML4SCI</h3>
+        <p>Mentored contributors on applied machine learning open-source projects.</p>
+      </article>
+      <article>
+        <p class="education-year">Aug 2018 — May 2019</p>
+        <h3>Deep Learning Türkiye</h3>
+        <p>Ran structured machine learning learning paths for eight mentees over approximately nine months.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="writing">
+    <div class="section-heading writing-heading">
+      <div>
+        <p class="eyebrow">Notes</p>
+        <h2>Latest writing</h2>
+      </div>
+      <a href="/posts/">View all posts <span>→</span></a>
+    </div>
+
+    {{- $pages := where site.RegularPages "Type" "posts" }}
+    <div class="portfolio-post-grid">
+      {{- range first 3 $pages.ByDate.Reverse }}
+      {{- $post := . }}
+      <article class="portfolio-post">
+        {{- with $post.Params.cover.image }}
+        <a class="portfolio-post-cover" href="{{ $post.RelPermalink }}" aria-label="{{ $post.Title }}">
+          <img src="{{ . | relURL }}" alt="{{ $post.Params.cover.alt | default $post.Title }}" loading="lazy">
+        </a>
+        {{- end }}
+        <div class="portfolio-post-copy">
+          <p class="post-date">{{ .Date.Format "January 2, 2006" }}</p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Summary | plainify | truncate 150 }}</p>
+          <a class="post-read" href="{{ .RelPermalink }}">Read article <span>→</span></a>
+        </div>
+      </article>
+      {{- end }}
+    </div>
+  </section>
+</div>
+{{- end }}
